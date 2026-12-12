@@ -1,0 +1,17 @@
+{
+  "report_title": "MarketMind AI Performance Report",
+  "page_size": "A4",
+  "sections": [
+    "Campaign Overview & Portfolio KPIs",
+    "Campaign Comparisons & Segmentation",
+    "Anomaly Detection Summary",
+    "ML Conversion Prediction & Model Evaluation",
+    "Budget Allocation Optimization",
+    "AI-Powered Recommendations",
+    "Revised Campaign Strategy & Uncertainty Disclaimer"
+  ],
+  "theme": {
+    "header_bg": "#0F172A",
+    "accent": "#3730A3"
+  }
+}
